@@ -6,6 +6,8 @@ Universal CMS Admin هو مشروع Dashboard/CMS مستقل صُمم ليكون
 
 > الإصدار الحالي: **v0.4.0 RC — U4 Release Engineering & Disposable Runtime Verification**
 
+**من تطوير [السيد نجم](https://elsayednegm.site). أعمال أخرى ودراسات حالة على الموقع.**
+
 ---
 
 ## Table of Contents
